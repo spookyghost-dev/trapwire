@@ -1,0 +1,15 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="popup.css"></head>
+<body>
+<div class="trust">READ-ONLY · ZERO WALLET CONNECT</div>
+<header><img src="icons/icon48.png" width="22" height="22" alt=""><b>TrapWire</b> <span>by Spookyghost</span><span id="ver" class="ver"></span><span id="dot" class="dot" title="API status"></span></header>
+<form id="f"><input id="mint" placeholder="Paste contract address" spellcheck="false" autocomplete="off"><button>Check</button></form>
+<div id="out"></div>
+<p class="hint">On DexScreener &amp; pump.fun lists, scanned coins get inline <b>⚑ TRAP</b> / <b>⚑ WARN</b> / <b>✓ CLEAN</b> badges. Token pages show a bottom-right TrapWire pill — click it to expand.</p>
+<details><summary>API settings</summary>
+<label>API Base URL<input id="api" spellcheck="false"></label>
+<button id="save" type="button">Save</button> <span id="saved"></span>
+<p class="hint">Default: https://spookyghost.dev/trapwire (TrapWire by Spookyghost). To use another TrapWire API, enter its https URL and allow access when Chrome asks.</p>
+</details>
+<script src="popup.js"></script>
+</body></html>

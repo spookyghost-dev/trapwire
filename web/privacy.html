@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy Policy — TrapWire by Spookyghost</title>
+<meta name="description" content="Privacy policy for the TrapWire by Spookyghost browser extension and the TrapWire API.">
+<link rel="canonical" href="https://spookyghost.dev/trapwire/privacy">
+<style>
+:root{--bg:#07080c;--panel:#0c1018;--line:rgba(142,240,200,.14);--line2:rgba(255,255,255,.07);--mint:#8ef0c8;--txt:#eef2f8;--txt2:#c3cada;--mut:#8b94a8;--violet:#a78bfa;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;--sans:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--txt);font-family:var(--sans);line-height:1.65}
+body{background-image:linear-gradient(rgba(142,240,200,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(142,240,200,.045) 1px,transparent 1px);background-size:32px 32px}
+a{color:var(--mint);text-decoration:none;border-bottom:1px solid rgba(142,240,200,.35)}
+a:hover{border-bottom-color:var(--mint)}
+.wrap{max-width:820px;margin:0 auto;padding:28px 20px 64px}
+header.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border:1px solid var(--line2);border-radius:14px;background:rgba(12,16,24,.85);margin-bottom:28px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.2px;border:0}
+.brand img{width:26px;height:26px}
+.brand span{font-family:var(--mono);font-size:12px;color:var(--violet);border:1px solid rgba(167,139,250,.35);border-radius:999px;padding:1px 8px}
+.back{font-family:var(--mono);font-size:12px;border:0;color:var(--mut)}
+.kicker{font-family:var(--mono);font-size:12px;letter-spacing:.18em;color:var(--mint);text-transform:uppercase;margin:0 0 8px}
+h1{font-size:clamp(28px,5vw,40px);line-height:1.15;margin:0 0 8px;letter-spacing:-.02em}
+.meta{color:var(--mut);font-family:var(--mono);font-size:12px;margin:0 0 24px}
+.card{background:rgba(12,16,24,.9);border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin:0 0 16px}
+h2{font-size:18px;margin:0 0 10px;color:var(--txt)}
+p{margin:0 0 10px;color:var(--txt2)}
+p:last-child{margin-bottom:0}
+ul{margin:0;padding-left:20px;color:var(--txt2)}
+li{margin:0 0 6px}
+li:last-child{margin-bottom:0}
+code{font-family:var(--mono);font-size:.9em;color:var(--mint);background:rgba(142,240,200,.08);padding:1px 6px;border-radius:6px}
+.tl{color:var(--mint);font-weight:600}
+footer{margin-top:28px;color:var(--mut);font-family:var(--mono);font-size:12px;text-align:center}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+<a class="brand" href="/trapwire/"><b>TrapWire</b> <span>by Spookyghost</span></a>
+<a class="back" href="/trapwire/">&larr; Back to TrapWire</a>
+</header>
+
+<p class="kicker">TrapWire by Spookyghost</p>
+<h1>Privacy Policy</h1>
+<p class="meta">Effective: December 22, 2026 &middot; Applies to the TrapWire browser extension (v0.2.1) and the TrapWire API at spookyghost.dev/trapwire</p>
+
+<section class="card">
+<h2>What TrapWire does</h2>
+<p>TrapWire is a read-only safety overlay for Solana traders. On <code>dexscreener.com</code> and <code>pump.fun</code> pages, the extension reads the Solana token mint addresses &mdash; and, on DexScreener lists, the liquidity pair addresses &mdash; shown on the page. It uses them to display pre-trade safety verdicts: block-0 bundle signals, mint and freeze authority status, Token-2022 trap extensions, holder concentration, and repeat-deployer / shared-funder warnings.</p>
+<p>TrapWire never connects to a wallet, never signs or sends transactions, and never asks you to log in.</p>
+</section>
+
+<section class="card">
+<h2>What we do not collect</h2>
+<ul>
+<li><span class="tl">No personal information</span> &mdash; no name, email, phone, or account data. There are no user accounts.</li>
+<li><span class="tl">No wallet private keys or seed phrases</span>, and no wallet addresses belonging to you.</li>
+<li><span class="tl">No authentication tokens</span> or cookies from other sites.</li>
+<li><span class="tl">No browsing history</span> outside the public Solana token and pair addresses visible on DexScreener and pump.fun pages.</li>
+<li><span class="tl">No tracking pixels, analytics SDKs, or advertising identifiers.</span></li>
+<li><span class="tl">No data sold, rented, or shared with third parties</span>, and no data used for advertising, credit, or any purpose unrelated to showing TrapWire verdicts.</li>
+</ul>
+</section>
+
+<section class="card">
+<h2>Network requests the extension makes</h2>
+<ul>
+<li><code>https://spookyghost.dev/trapwire/api/*</code> &mdash; fetches cached verdicts and the public flags index (used for inline feed badges), and runs on-demand scans when you click Scan. Requests contain only the public token mint address being checked.</li>
+<li><code>https://api.dexscreener.com/*</code> &mdash; resolves DexScreener pair addresses shown in list rows to their Solana token mint, so the right badge can be shown. Only public pair addresses are sent.</li>
+</ul>
+<p>If you change the API Base URL in the extension popup to a different TrapWire API, requests go to the URL you chose instead, and only after you grant Chrome's permission prompt.</p>
+</section>
+
+<section class="card">
+<h2>Local storage</h2>
+<p>The extension uses <code>chrome.storage.local</code> on your own device to store only:</p>
+<ul>
+<li>your UI preference for whether the bottom-right TrapWire pill is expanded or collapsed;</li>
+<li>a 60-second local cache of public token flags, so badges load quickly without repeat requests;</li>
+<li>your API Base URL setting, if you change it from the default.</li>
+</ul>
+<p>This data stays in your browser and can be removed by uninstalling the extension.</p>
+</section>
+
+<section class="card">
+<h2>Server-side rate limiting</h2>
+<p>Like any website, the TrapWire API receives your IP address when your browser makes a request. To protect the service from abuse, the API hashes client IP addresses with SHA-256 purely for hourly rate limiting of live scans. Raw IP addresses are never stored in our database. We do not use IP data to identify, profile, or track users.</p>
+<p>TrapWire stores public on-chain scan results (token mints, deployer and funder wallets, verdicts) so repeat lookups can be served from cache. This is public blockchain data, not personal data about you.</p>
+</section>
+
+<section class="card">
+<h2>Children</h2>
+<p>TrapWire is not directed at children under 13 and does not knowingly collect personal information from anyone.</p>
+</section>
+
+<section class="card">
+<h2>Changes &amp; contact</h2>
+<p>If this policy changes, the updated version will be posted on this page with a new effective date.</p>
+<p>Questions about privacy: visit <a href="https://spookyghost.dev/trapwire/">https://spookyghost.dev/trapwire/</a>.</p>
+</section>
+
+<footer>TrapWire by Spookyghost &middot; <a href="https://spookyghost.dev">spookyghost.dev</a> &middot; Read-only &middot; Zero wallet connect</footer>
+</div>
+</body>
+</html>

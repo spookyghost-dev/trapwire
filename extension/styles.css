@@ -1,0 +1,55 @@
+/* TrapWire by Spookyghost v0.2.0 — bottom-right floating pill + inline feed badges. Obsidian + mint tactical radar. */
+#trapwire-pill{position:fixed!important;right:16px!important;bottom:16px!important;top:auto!important;left:auto!important;z-index:2147483640!important;display:flex;flex-direction:column;align-items:flex-end;gap:8px;font:12px/1.4 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#d7e3ea;pointer-events:none;max-width:calc(100vw - 32px)}
+#trapwire-pill *{box-sizing:border-box;font-family:inherit}
+#trapwire-pill .tw-pill,#trapwire-pill .tw-card{pointer-events:auto}
+#trapwire-pill button{cursor:pointer}
+#trapwire-pill .tw-pill{display:inline-flex;align-items:center;gap:7px;padding:7px 12px;border-radius:999px;background:#0b0f14;color:#d7e3ea;border:1px solid #1f2a33;box-shadow:0 6px 22px rgba(0,0,0,.55),0 0 0 1px rgba(61,255,176,.06);font-size:12px;font-weight:700;letter-spacing:.04em;line-height:1}
+#trapwire-pill .tw-pill:hover{border-color:#2f4351}
+#trapwire-pill .tw-dot{width:9px;height:9px;border-radius:50%;background:#6b7c8a;box-shadow:0 0 8px currentColor;flex:none}
+#trapwire-pill .tw-pill-brand{color:#7f93a3;font-weight:800;text-transform:uppercase;font-size:10px;letter-spacing:.12em}
+#trapwire-pill .tw-pill-verdict{font-weight:900;letter-spacing:.06em}
+#trapwire-pill .tw-caret{color:#5d7080;font-size:10px}
+#trapwire-pill .tw-card{width:320px;max-width:calc(100vw - 32px);background:#0b0f14;border:1px solid #1f2a33;border-radius:12px;padding:10px 12px 12px;box-shadow:0 10px 34px rgba(0,0,0,.65);background-image:linear-gradient(rgba(61,255,176,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(61,255,176,.035) 1px,transparent 1px);background-size:16px 16px}
+#trapwire-pill .tw-card-head{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+#trapwire-pill .tw-brand{font-weight:900;color:#e8f2f7;letter-spacing:.02em}
+#trapwire-pill .tw-tag{font-weight:900;font-size:11px;letter-spacing:.08em;padding:2px 7px;border-radius:6px;border:1px solid currentColor}
+#trapwire-pill .tw-spacer{flex:1}
+#trapwire-pill .tw-icon{background:transparent;border:0;color:#7f93a3;font-size:16px;line-height:1;padding:2px 5px;border-radius:6px}
+#trapwire-pill .tw-icon:hover{color:#e8f2f7;background:#16202a}
+#trapwire-pill .tw-sym{font-weight:800;color:#e8f2f7;font-size:13px}
+#trapwire-pill .tw-mint{font-family:ui-monospace,SFMono-Regular,Menlo,monospace!important;color:#6f8391;font-size:11px;margin:1px 0 6px}
+#trapwire-pill .tw-dim{color:#7f93a3;font-weight:500}
+#trapwire-pill .tw-note{color:#b7c6d0;margin:4px 0}
+#trapwire-pill ul{margin:4px 0 6px;padding:0 0 0 16px}
+#trapwire-pill li{margin:2px 0;color:#c9d6de}
+#trapwire-pill .tw-flags li::marker{color:#ff4d5e}
+#trapwire-pill .tw-pos{list-style:none;padding-left:0}
+#trapwire-pill .tw-pos li{color:#3dffb0}
+#trapwire-pill .tw-trail{display:flex;gap:12px;flex-wrap:wrap;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;color:#c9d6de;border-top:1px dashed #1f2a33;padding-top:6px;margin-top:6px}
+#trapwire-pill .tw-actions{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+#trapwire-pill .tw-btn{font-size:12px;font-weight:800;border-radius:8px;padding:6px 10px;border:1px solid #3dffb0;background:rgba(61,255,176,.12);color:#3dffb0;text-decoration:none;display:inline-flex;align-items:center}
+#trapwire-pill .tw-btn:hover{background:rgba(61,255,176,.22)}
+#trapwire-pill .tw-btn[disabled]{opacity:.6;cursor:default}
+#trapwire-pill .tw-btn.tw-ghost{border-color:#2f4351;background:transparent;color:#c9d6de}
+#trapwire-pill .tw-btn.tw-ghost:hover{border-color:#5d7080}
+#trapwire-pill.tw-TRAP .tw-dot{background:#ff3b4e;color:#ff3b4e}
+#trapwire-pill.tw-TRAP .tw-pill{border-color:rgba(255,59,78,.55)}
+#trapwire-pill.tw-TRAP .tw-pill-verdict,#trapwire-pill.tw-TRAP .tw-tag{color:#ff5c6c}
+#trapwire-pill.tw-CAUTION .tw-dot{background:#ffb020;color:#ffb020}
+#trapwire-pill.tw-CAUTION .tw-pill{border-color:rgba(255,176,32,.5)}
+#trapwire-pill.tw-CAUTION .tw-pill-verdict,#trapwire-pill.tw-CAUTION .tw-tag{color:#ffbe4d}
+#trapwire-pill.tw-CAUTION .tw-flags li::marker{color:#ffb020}
+#trapwire-pill.tw-CLEAN .tw-dot{background:#3dffb0;color:#3dffb0}
+#trapwire-pill.tw-CLEAN .tw-pill{border-color:rgba(61,255,176,.4)}
+#trapwire-pill.tw-CLEAN .tw-pill-verdict,#trapwire-pill.tw-CLEAN .tw-tag{color:#3dffb0}
+#trapwire-pill.tw-UNKNOWN .tw-pill-verdict,#trapwire-pill.tw-ERROR .tw-pill-verdict,#trapwire-pill.tw-LOADING .tw-pill-verdict{color:#9fb1bd}
+#trapwire-pill.tw-LOADING .tw-dot{animation:tw-pulse 1s ease-in-out infinite}
+@keyframes tw-pulse{50%{opacity:.3}}
+@media (max-width:600px){#trapwire-pill{right:10px!important;bottom:10px!important}#trapwire-pill .tw-card{width:290px}}
+
+/* Inline feed badges (DexScreener lists, pump.fun cards) */
+.trapwire-badge{display:inline-flex!important;align-items:center;vertical-align:middle;margin:0 0 0 6px!important;padding:1px 6px!important;border-radius:999px!important;font:800 10px/1.5 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif!important;letter-spacing:.04em;white-space:nowrap!important;text-decoration:none!important;cursor:pointer!important;position:relative;z-index:2;flex:none;border:1px solid transparent}
+.trapwire-badge.tw-TRAP{background:rgba(255,59,78,.16)!important;color:#ff5c6c!important;border-color:rgba(255,59,78,.6)!important}
+.trapwire-badge.tw-WARN{background:rgba(255,176,32,.14)!important;color:#ffbe4d!important;border-color:rgba(255,176,32,.55)!important}
+.trapwire-badge.tw-CLEAN{background:transparent!important;color:#3dffb0!important;border-color:rgba(61,255,176,.35)!important;font-weight:700!important;opacity:.85;padding:0 5px!important}
+.trapwire-badge:hover{filter:brightness(1.2)}

@@ -1,0 +1,15 @@
+node_modules/
+.wrangler/
+.dev.vars
+.dev.vars.*
+.env
+.env.*
+dist/
+target/
+keys/
+*keypair*.json
+*-keypair.json
+*deployer*.json
+*.db
+*.sqlite
+.DS_Store

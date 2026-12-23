@@ -1,0 +1,10 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "trapwire",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-22",
+  "d1_databases": [
+    { "binding": "TRAPWIRE_DB", "database_name": "trapwire-db", "database_id": "<YOUR_D1_DATABASE_ID>" }
+  ],
+  "observability": { "enabled": true }
+}
